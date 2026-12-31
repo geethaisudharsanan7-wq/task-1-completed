@@ -1,0 +1,182 @@
+### 1\. capitalize(), upper(), lower(), swapcase()
+
+#1) Get a student's name and convert the first letter into uppercase.
+'''
+name=str(input("enter your name:"))
+print(name.capitalize())'''
+
+#2)Get a sentence and convert all characters into uppercase.
+'''
+sentence=str(input("enter your name:"))
+print(sentence.upper())'''
+
+#3)Get a name and convert all characters into lowercase.
+'''sentence=str(input("enter your name:"))
+print(sentence.lower())'''
+
+#4)Convert uppercase letters into lowercase and lowercase letters into uppercase.
+'''
+sen="GEETHAI sudharsan"
+print(sen.swapcase())
+'''
+### 2\. center()
+
+#5). Get a name from the user and display it at the centre of a 30-character width using `*`.
+'''
+name = str(input("Enter your name: "))
+print(name.center(30, "*"))'''
+
+#6)### 3\. encode()
+
+#7)Get a message from the user and encode it using UTF-8.
+'''
+message = input("Enter a message: ")
+print(message.encode("utf-8"))
+'''
+
+#8) Encode a given string using UTF-16 and display the result.
+'''
+text = input("Enter a string: ")
+print(text.encode("utf-16"))'''
+
+
+### 4\. startswith() and endswith()
+
+#9) Get an email address and check whether it starts with `"admin"`.
+'''
+email=input("enter your email:")
+print(email.startswith("admin"))'''
+
+
+#10)Get a filename and check whether it ends with `".pdf"`.
+'''
+file=input("enter your file:")
+print(file.endswith("pdf"))'''
+#11)Get a name and check whether it starts with a vowel
+'''
+name = input("Enter a name: ")
+print(name.startswith(("a", "e", "i", "o", "u", "A", "E", "I", "O", "U")))
+'''
+
+### 5\. expandtabs()
+
+#12)Display student details using tab spaces between name, age and department.
+'''
+a="Hello\tworld"
+print(a.expandtabs())
+'''
+#13)Change the tab size to 4 and display the output.
+'''
+a="Hello\tworld"
+print(a.expandtabs(4))'''
+
+#6\. find() and index()
+
+#14) Find the position of the character `'a'` in a given string.
+'''
+string=str(input("enter your string:"))
+print(string.index("a"))'''
+
+#15)Find the first occurrence of a particular word in a sentence.
+'''
+sentence = input("Enter a sentence: ")
+word = input("Enter a word to find: ")
+print(sentence.find(word))'''
+
+#16)Find the position of a character entered by the user. Handle the case when it is not found.
+'''
+text = input("Enter: ")
+ch = input("Enter character: ")
+
+pos = text.find(ch)
+if pos != -1:
+    print(pos)
+else:
+    print("Not found")'''
+
+### 7\. String Checking Methods
+
+#17)Get a string and check whether it contains only alphabets and numbers.
+'''
+a="hello1234"
+print(a.isalnum())
+'''
+#18) Get a number as a string and check whether it contains only digits.
+'''
+a="12345"
+print(a.isdigit())'''
+
+#19)Check whether a given string contains only alphabetic characters
+'''
+a="jeevi"
+print(a.isalpha())'''
+
+#20)Get a username and check whether it contains only alphanumeric characters.
+'''
+username = input("Enter a username: ")
+print(username.isalnum())'''
+
+#8\. ljust() and rjust()
+
+#21) Display a student's name left-aligned within 20 characters using `-`.
+'''
+name=str(input("enter the name:"))
+print(name.ljust(20,"-"))'''
+
+#22)Display a product name right-aligned within 20 characters using `*`.
+'''
+name=str(input("enter the name:"))
+print(name.rjust(20,"*"))'''
+
+### 9\. strip(), lstrip(), rstrip()
+
+#23)Get a name with extra spaces and remove spaces from both sides.
+'''
+name = input("Enter: ")
+print(name.strip())
+#Remove only the leading spaces from a sentence.
+print(name.lstrip())
+#Remove only the trailing spaces from a sentence.
+print(name.rstrip())
+'''
+
+### 10\. format()
+
+#26)Get student name, course and fees. Display them in a formatted sentence.
+'''
+name = input("Enter student name: ")
+course = input("Enter course: ")
+fees = input("Enter fees: ")
+print(f"Student {name} is enrolled in {course} with fees {fees}.")
+'''
+
+#27)Get product name, quantity and price. Display a shopping bill.
+'''
+product = input("Enter product name: ")
+qty = int(input("Enter quantity: "))
+price = int(input("Enter price: "))
+
+total = qty * price
+
+print(f"Product: {product} | Qty: {qty} | Price: {price} | Total: {total}")
+'''
+#28)Get employee name, ID and salary. Display employee details using an f-string.
+'''
+name = input("Enter employee name: ")
+emp_id = input("Enter employee ID: ")
+salary = int(input("Enter salary: "))
+
+print(f"Employee Name: {name} | ID: {emp_id} | Salary: {salary}")
+'''
+
+### 11\. zfill()
+
+#30)Get a number from the user and make it a 10-digit number by adding zeros at the beginning.
+'''
+num = input("Enter a number: ")
+print(num.zfill(10))
+'''
+
+#31)Get a student ID and display it in a 6-digit format using `zfill()`
+student = input("Enter student ID: ")
+print(student.zfill(6))
